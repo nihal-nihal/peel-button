@@ -1,0 +1,63 @@
+@font-face {
+  font-family: Inter;
+  src: url("./inter.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+body {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  height: 100dvh;
+  overflow: hidden;
+  background: #eee;
+}
+button {
+  position: relative;
+  width: min(67vw, 280px);
+  aspect-ratio: 3.52;
+  container-type: inline-size;
+  background: linear-gradient(#429dff, #0065e8);
+  border: 0;
+  border-radius: 100px;
+  box-shadow:
+    inset 0 1px 5px #00449e,
+    0 0 0 4px #fff,
+    0 6px 16px #0003;
+  color: white;
+  font: 600 min(8vw, 34px) system-ui;
+  letter-spacing: -0.045em;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+button:active {
+  cursor: grabbing;
+}
+body {
+  background:
+    linear-gradient(rgba(248, 248, 248, 0.25), rgba(248, 248, 248, 0.25)),
+    url("./scene.jpg") center/cover no-repeat !important;
+}
+
+body,
+button,
+input,
+output,
+.status {
+  font-family: Inter, sans-serif !important;
+}
+button {
+  padding: 0;
+  transition: transform 0.24s cubic-bezier(0.22, 1.68, 0.38, 1);
+  font-size: min(8.14vw, 34px);
+}
+canvas {
+  position: absolute;
+  width: 171.43%;
+  height: 400%;
+  left: -35.715%;
+  top: -237.5%;
+  pointer-events: none;
+  filter: drop-shadow(0 5px 4px #0002);
+}
